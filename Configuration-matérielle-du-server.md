@@ -29,14 +29,18 @@ Concernant les conteneurs Prometheus et Grafana, aucunes spécifications sur la 
 
 ### Décision (commande auprès du fournisseur de cloud)
 
-|Critères|Choix|
+|Critères|Décision|
 |:--|:--|
 |OS|Debian 13|
-|Docker|v29|
 |vCPU|2|
 |vRam|4Go|
 |OS Storage - SSD|8 Go|
-|Docker Data Storage - SSD|20 Go|
+|Data Storage - SSD|20 Go|
+
+Pré-requis
+|Critères|Décision|
+|:--|:--|
+|Docker|v29|
 
 Réseau: Il s'agit d'éviter autant que possible la latence entre les clients et le serveur. Notre infrastructure sera déployée dans un seul sous-réseau, donc c'est en ordre !
 
