@@ -49,7 +49,7 @@ promhttp_metric_handler_requests_total{code="500"} 0
 promhttp_metric_handler_requests_total{code="503"} 0
 ```
 
-## Configuration Prometheus
+## PROMETHEUS - Configuration de l'agent et récupération des métriques
 
 ### Prérequis
 Une fois le 'node exporter' fonctionnel et atteignable depuis le serveur prometheus, 
