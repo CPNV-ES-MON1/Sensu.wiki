@@ -135,10 +135,25 @@ http://<prometheus>/graph
 
 ### Ajouter la source de données
 
+```
+GRAFANA -> Data sources -> Add new data source -> Select Prometheus
+```
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6c22df7a-e75e-44f5-8a32-22152cdda0e3" width="600">
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fb18d4f0-5e40-40c2-a837-e23da44d9af4" width="600">
+</p>
+
+### Récupérer un modèle json de Dashboard
+
+```
+https://grafana.com/grafana/dashboards/1860-node-exporter-full/
+```
+
+### Importer un dashboard à l'aide d'un modèle json
 
 ```
 GRAFANA -> DASHBOARD -> NEW -> IMPORT
@@ -146,3 +161,10 @@ GRAFANA -> DASHBOARD -> NEW -> IMPORT
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f2724013-bc26-478b-9668-b08961bf551a" width="600">
 </p>
+
+### Résultat obtenu
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5b33f1ce-87b7-4088-8fa6-493b67b5dfdb" width="600">
+</p>
+
