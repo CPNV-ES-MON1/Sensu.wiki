@@ -88,8 +88,9 @@ curl -X POST <prometheus>/reload
 http://<prometheus>/targets
 ```
 
-<img width="1183" height="279" alt="image" src="https://github.com/user-attachments/assets/5f5a075e-fb06-430d-80aa-73eaff1b6e73" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5f5a075e-fb06-430d-80aa-73eaff1b6e73" width="600">
+</p>
 
 #### Tester les différentes requêtes (queries)
 
@@ -103,7 +104,11 @@ http://<prometheus>/graph
 100 - (avg by(instance)(rate(node_cpu_seconds_total{mode="idle"}[1m])) * 100)
 ```
 
-<img width="1180" height="801" alt="image" src="https://github.com/user-attachments/assets/20d8bbc9-c489-4302-8941-d63c9272f144" />
+<img width="1180" height="801" alt="image"  />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/20d8bbc9-c489-4302-8941-d63c9272f144" width="600">
+</p>
 
 
 **RAM**
@@ -112,8 +117,9 @@ http://<prometheus>/graph
 (1 - (node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes)) * 100
 ```
 
-<img width="1174" height="805" alt="image" src="https://github.com/user-attachments/assets/c8a577ab-e4ed-4816-9665-689b8c107518" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c8a577ab-e4ed-4816-9665-689b8c107518" width="600">
+</p>
 
 **DISQUE**
 
@@ -121,4 +127,6 @@ http://<prometheus>/graph
 (1 - (node_filesystem_avail_bytes / node_filesystem_size_bytes)) * 100
 ```
 
-<img width="1174" height="805" alt="image" src="https://github.com/user-attachments/assets/deeb9e33-74a9-4ed4-9c84-99d7d0039fa6" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/deeb9e33-74a9-4ed4-9c84-99d7d0039fa6" width="600">
+</p>
