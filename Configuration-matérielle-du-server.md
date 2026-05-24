@@ -14,7 +14,7 @@ Pour ce projet, la partie IaaS est déjà livrée à l'aide d'un projet Terrafor
 
 Docker propose différentes distributions sans en conseiller une en particulier. La version [Debian 13](https://docs.docker.com/engine/install/debian/#prerequisites) est retenue afin d'être sur une distribution déjà bien maîtrisée par notre équipe et très répandue. De plus notre environnement de développement est aligné sur cet OS.
 
-Concernant les conteneurs Prometheus et Grafana, aucunes spécifications sur la version du Docker Engine. Nous partons donc sur la LTS actuelle et n'allons pas fixer une version spécifique. Au moment de notre projet nous en sommmes à la version `Docker version 29.5.2`.
+Concernant les conteneurs Prometheus et Grafana, aucunes spécifications sur la version du Docker Engine. Nous partons donc sur la LTS actuelle. Au moment de notre projet nous en sommmes à la version `Docker version 29.5.2`.
 
 ### Ressources matérielles requises
 
