@@ -95,6 +95,7 @@ http://<prometheus>/targets
 
 ```
 http://<prometheus>/graph
+```
 
 **CPU**
 
