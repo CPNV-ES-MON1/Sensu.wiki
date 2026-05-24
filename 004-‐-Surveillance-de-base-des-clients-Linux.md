@@ -4,7 +4,7 @@
 
 Afin de pouvoir suivre la consommation CPU, RAM et disque de nos clients Linux, le modèle proposé par Prometheus implique le déploiement sur chaque hôte à surveiller d'un [node exporter](https://prometheus.io/docs/guides/node-exporter/) qui n'est rien d'autres qu'un conteneur disposant d'une api REST.
 
-## Aspects techniques
+## CLIENT LINUX - Déploiement de l'agent
 
 ### Prérequis
 
