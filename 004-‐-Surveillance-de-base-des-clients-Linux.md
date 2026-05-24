@@ -130,3 +130,19 @@ http://<prometheus>/graph
 <p align="center">
   <img src="https://github.com/user-attachments/assets/deeb9e33-74a9-4ed4-9c84-99d7d0039fa6" width="600">
 </p>
+
+## GRAFANA - Configuration du Dashboard
+
+### Ajouter la source de données
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6c22df7a-e75e-44f5-8a32-22152cdda0e3" width="600">
+</p>
+
+
+```
+GRAFANA -> DASHBOARD -> NEW -> IMPORT
+```
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f2724013-bc26-478b-9668-b08961bf551a" width="600">
+</p>
